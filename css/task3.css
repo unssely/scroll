@@ -1,0 +1,17 @@
+*,
+*::after,
+*::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.carousel {
+    overflow-x: scroll;
+}
+
+.carousel img {
+    width: 250px;     
+    height: 250px;     
+    object-fit: cover; 
+    border-radius: 12px;
+}

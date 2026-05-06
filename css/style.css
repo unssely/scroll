@@ -1,0 +1,66 @@
+*,
+*::after,
+*::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.block {
+    margin-top: 300px;
+    margin-bottom: 300px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 200px;
+    height: 200px;
+    background: darkblue;
+    color: white;
+    animation: appear 4s;
+    animation-timeline: scroll(nerest block);
+}
+
+.container{
+    width: 1000px;
+    height: 500px;
+    overflow-y: scroll;
+    background: lavender;
+    border: 2px solid darkblue;
+    margin: 1000px auto;
+    animation: gradient;
+    animation-timeline: scroll(self block);
+}
+
+
+@keyframes appear{
+    0% {
+        background: darkblue;
+        opacity: 0;
+        transform: scale(0);
+    }
+    50%{
+        background: darkblue;
+        opacity: 0.5;
+        transform: scale(1.2);
+    }
+    100%{
+        background: darkmagenta;
+        opacity: 1;
+        transform: scale(1);
+
+    }
+}
+
+
+@keyframes gradient {
+    from{
+        background: lavender;
+    }
+    to{
+        background: rgb(164, 164, 207);
+    }
+}
+
+
+
+
+
+
